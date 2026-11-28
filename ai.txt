@@ -29,3 +29,7 @@ Services-Note: no standalone graphic-design service; video and drone samples cur
 Services-Overview: https://clippio.sk/co-robime/
 Videos-Portfolio: https://clippio.sk/videa/
 Additional-Capabilities: film production services, live streaming, special events production, wedding videography, real estate videography, video marketing, short-form video production, product presentation
+
+Gear-Page: https://clippio.sk/technika/
+Gear: DJI Osmo Pocket 3, DJI Osmo Mobile, DJI Mini Mic (pair), DJI Mini 3 drone, iPhones, tripods; works with Sony A7 series, A7S III/FX3, ZV-E10/ZV-E1 and similar hybrid cameras.
+
