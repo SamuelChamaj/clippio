@@ -41,28 +41,16 @@
     </header>
 
     <section class="service-detail-section">
-      <div class="package-grid" style="margin-top:2rem">
-        <article class="package-card">
-          <p class="package-card__label">Video</p>
-          <h3>Natáčanie videí</h3>
-          <p class="package-card__lead">Promo videá, Reels, YouTube a short-form obsah so strihom v cene.</p>
-          <p class="package-card__body">Od 19 €. Ideálne pre značky, prevádzky a sociálne siete. Hotový obsah, ktorý môžeš hneď použiť.</p>
-          <p><a href="/natacanie-videi/" class="button">Viac o natáčaní videí</a></p>
-        </article>
-        <article class="package-card">
-          <p class="package-card__label">Foto</p>
-          <h3>Fotenie</h3>
-          <p class="package-card__lead">Čisté, použiteľné fotografie pre web, sociálne siete aj tlač.</p>
-          <p class="package-card__body">Od 59 €. Portréty, produkty, prevádzky, tímy a menšie eventy.</p>
-          <p><a href="/fotenie/" class="button">Viac o fotení</a></p>
-        </article>
-        <article class="package-card">
-          <p class="package-card__label">Dron</p>
-          <h3>Práca s dronom</h3>
-          <p class="package-card__lead">Letecké zábery, ktoré ukážu miesto z výšky.</p>
-          <p class="package-card__body">Od 79 €. Nehnuteľnosti, eventy, prehľadové zábery a doplnok k foteniu alebo videu.</p>
-          <p><a href="/praca-s-dronom/" class="button">Viac o dronoch</a></p>
-        </article>
+      <div class="hover-reveal-cards" style="margin-top:2.5rem;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;width:min(100%,76rem);margin-left:auto;margin-right:auto">
+        <a class="hover-reveal-card" style="--card-image:url(/assets/images/hero-foreground-source.webp)" href="/natacanie-videi/">
+          <div class="hover-reveal-card__copy"><p>od 19 €</p><h3>Natáčanie videí</h3></div>
+        </a>
+        <a class="hover-reveal-card" style="--card-image:url(https://drive.google.com/thumbnail?id=1p9JpoQTbd36j8HMaDYNZ1hPvG9lFrVTg&sz=w1600)" href="/fotenie/">
+          <div class="hover-reveal-card__copy"><p>od 59 €</p><h3>Fotenie</h3></div>
+        </a>
+        <a class="hover-reveal-card" style="--card-image:url(/assets/images/dron-mini3-flying.webp)" href="/praca-s-dronom/">
+          <div class="hover-reveal-card__copy"><p>od 79 €</p><h3>Práca s dronom</h3></div>
+        </a>
       </div>
     </section>
 
