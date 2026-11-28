@@ -23,21 +23,20 @@
   if (!track) return;
 
   // Skeleton placeholders while loading
-  const skeletonCount = 6;
+  const skeletonCount = 5;
   for (let i = 0; i < skeletonCount; i++) {
     const sk = document.createElement('div');
     sk.className = 'skeleton-card';
     track.appendChild(sk);
   }
 
-  // Simple continuous scroll for skeletons
   let skPos = 0;
   let skAnim = null;
   function startSkeletonScroll() {
-    const speed = 0.8;
+    const speed = 0.4;
     function step() {
       skPos -= speed;
-      if (skPos <= -280) skPos += 280; // approximate card+gap
+      if (skPos <= -280) skPos += 280;
       track.style.transform = `translateX(${skPos}px)`;
       skAnim = requestAnimationFrame(step);
     }
@@ -61,6 +60,19 @@
     return;
   }
 
+  // Take exactly 5 different videos (or all if fewer)
+  const unique = [];
+  const seen = new Set();
+  for (const v of videos) {
+    const key = v.thumbnail || v.profile || v.embedUrl || JSON.stringify(v);
+    if (!seen.has(key)) {
+      seen.add(key);
+      unique.push(v);
+      if (unique.length >= 5) break;
+    }
+  }
+  const show = unique.length ? unique : videos.slice(0, 5);
+
   function makeCard(v) {
     const el = document.createElement('div');
     el.className = 'video-card';
@@ -83,37 +95,50 @@
     return el;
   }
 
-  // Duplicate many times for seamless infinite (no visible reset)
-  const copies = Math.max(3, Math.ceil(12 / videos.length));
-  for (let c = 0; c < copies; c++) {
-    videos.forEach(v => track.appendChild(makeCard(v)));
-  }
+  // Build one sequence, then clone it exactly once for seamless loop
+  const sequence = document.createElement('div');
+  sequence.style.display = 'flex';
+  sequence.style.gap = '1.25rem';
+  show.forEach(v => sequence.appendChild(makeCard(v)));
+  track.appendChild(sequence);
 
-  // JS-driven continuous scroll that resets invisibly
+  const clone = sequence.cloneNode(true);
+  // re-bind clicks on clone
+  Array.from(clone.children).forEach((card, i) => {
+    card.onclick = () => openVideoModal(show[i]);
+  });
+  track.appendChild(clone);
+
+  // Measure exact width of one sequence
+  let seqWidth = 0;
+  function measure() {
+    seqWidth = sequence.offsetWidth + parseFloat(getComputedStyle(sequence).gap || 0);
+    if (!seqWidth) seqWidth = show.length * 280;
+  }
+  // Wait a frame for layout
+  requestAnimationFrame(() => {
+    measure();
+    startScroll();
+  });
+  window.addEventListener('resize', measure);
+
   let pos = 0;
-  let cardWidth = 260 + 20; // width + gap approx
-  const speed = 0.6; // px per frame
+  const speed = 0.28; // slower
   let paused = false;
   marquee.addEventListener('mouseenter', () => paused = true);
   marquee.addEventListener('mouseleave', () => paused = false);
 
-  function measure() {
-    const first = track.children[0];
-    if (first) cardWidth = first.offsetWidth + 20;
-  }
-  measure();
-  window.addEventListener('resize', measure);
-
-  function loop() {
-    if (!paused) {
-      pos -= speed;
-      const total = track.children.length * cardWidth;
-      if (pos <= -total / 2) pos += total / 2; // jump back by half (seamless because duplicated)
-      track.style.transform = `translateX(${pos}px)`;
+  function startScroll() {
+    function loop() {
+      if (!paused && seqWidth > 0) {
+        pos -= speed;
+        if (pos <= -seqWidth) pos += seqWidth;
+        track.style.transform = `translateX(${pos}px)`;
+      }
+      requestAnimationFrame(loop);
     }
     requestAnimationFrame(loop);
   }
-  requestAnimationFrame(loop);
 
   function openVideoModal(v) {
     let modal = document.getElementById('home-video-modal');
