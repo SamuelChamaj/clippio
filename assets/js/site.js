@@ -338,7 +338,6 @@
           url.searchParams.set('folder', fotenieFolder);
           sources.push(url.toString());
         }
-        sources.push(assetUrl('data/portfolio.json'));
       } else if (portfolioSource === 'video') {
         if (videoListUrl) sources.push(videoListUrl);
         sources.push(assetUrl('data/portfolio-video.json'));

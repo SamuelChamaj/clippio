@@ -1,9 +1,1 @@
-{
-  "items": [
-    {"title": "Dron · Nitra", "id": "nitra", "image": "/assets/images/dron-hero-nitra.webp"},
-    {"title": "Dron · Mini 3", "id": "dron", "image": "/assets/images/dron-mini3-flying.webp"},
-    {"title": "Video · ukážka", "id": "video", "image": "/assets/images/hero-foreground-source.webp"},
-    {"title": "Fotenie · ukážka", "id": "blue", "image": "/assets/images/hero-foreground-blue.webp"},
-    {"title": "Fotenie · detail", "id": "dark", "image": "/assets/images/hero-foreground-dark-blue.webp"}
-  ]
-}
+{"items":[]}
