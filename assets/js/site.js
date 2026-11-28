@@ -331,11 +331,14 @@
       } catch (e) {}
       const sources = [];
       const fotenieFolder = '1WHV9yLnWAbPvmB_w8Y58e6vrB_2BmtYJ';
-      if (portfolioSource === 'fotenie' && driveListUrl) {
-        const url = new URL(driveListUrl);
-        url.searchParams.set('source', 'portfolio');
-        url.searchParams.set('folder', fotenieFolder);
-        sources.push(url.toString());
+      if (portfolioSource === 'fotenie') {
+        sources.push(assetUrl('data/portfolio.json'));
+        if (driveListUrl) {
+          const url = new URL(driveListUrl);
+          url.searchParams.set('source', 'portfolio');
+          url.searchParams.set('folder', fotenieFolder);
+          sources.push(url.toString());
+        }
       } else if (portfolioSource === 'video') {
         if (videoListUrl) sources.push(videoListUrl);
         sources.push(assetUrl('data/portfolio-video.json'));

@@ -1,54 +1,9 @@
 {
   "items": [
-    {
-      "title": "Produkt · motocykel",
-      "id": "11VwHA_mz_b7rf6sTLUtF7FlD7lCofYSI",
-      "image": "https://lh3.googleusercontent.com/d/11VwHA_mz_b7rf6sTLUtF7FlD7lCofYSI=w1600"
-    },
-    {
-      "title": "Produkt · model",
-      "id": "1CFbYARp8PkMB1fmOtW3BeX8MDwlbSBxZ",
-      "image": "https://lh3.googleusercontent.com/d/1CFbYARp8PkMB1fmOtW3BeX8MDwlbSBxZ=w1600"
-    },
-    {
-      "title": "Event · reportáž",
-      "id": "1RtOl18fOR1-oiv4e6v2_BQV5Gk38Hv71",
-      "image": "https://lh3.googleusercontent.com/d/1RtOl18fOR1-oiv4e6v2_BQV5Gk38Hv71=w1600"
-    },
-    {
-      "title": "Event · podujatie",
-      "id": "1X3XziwE0JnXpb9oJ9qUuWmYVwdqLWMYx",
-      "image": "https://lh3.googleusercontent.com/d/1X3XziwE0JnXpb9oJ9qUuWmYVwdqLWMYx=w1600"
-    },
-    {
-      "title": "Produkt · vozidlo",
-      "id": "1ebZImowBryIQPXmw3pj6UHE1-grjPANR",
-      "image": "https://lh3.googleusercontent.com/d/1ebZImowBryIQPXmw3pj6UHE1-grjPANR=w1600"
-    },
-    {
-      "title": "Event · podujatie",
-      "id": "1p9JpoQTbd36j8HMaDYNZ1hPvG9lFrVTg",
-      "image": "https://lh3.googleusercontent.com/d/1p9JpoQTbd36j8HMaDYNZ1hPvG9lFrVTg=w1600"
-    },
-    {
-      "title": "Produkt · model",
-      "id": "1pfScwwjR1vCBJB-RrrHUtRJwYjgti-Cr",
-      "image": "https://lh3.googleusercontent.com/d/1pfScwwjR1vCBJB-RrrHUtRJwYjgti-Cr=w1600"
-    },
-    {
-      "title": "Produkt · vozidlo",
-      "id": "1ylVh220WZZcz7XOM7UU6fYwN9Gw2krIS",
-      "image": "https://lh3.googleusercontent.com/d/1ylVh220WZZcz7XOM7UU6fYwN9Gw2krIS=w1600"
-    },
-    {
-      "title": "Prevádzka · záhrada",
-      "id": "18orwPBnYEDFJH4bLb7F0A2Lxpm7BdKfr",
-      "image": "https://lh3.googleusercontent.com/d/18orwPBnYEDFJH4bLb7F0A2Lxpm7BdKfr=w1600"
-    },
-    {
-      "title": "Detail · príroda",
-      "id": "1JjJHzqjBJx8VkBxW093kCmwCZd8FMhMo",
-      "image": "https://lh3.googleusercontent.com/d/1JjJHzqjBJx8VkBxW093kCmwCZd8FMhMo=w1600"
-    }
+    {"title": "Dron · Nitra", "id": "nitra", "image": "/assets/images/dron-hero-nitra.webp"},
+    {"title": "Dron · Mini 3", "id": "dron", "image": "/assets/images/dron-mini3-flying.webp"},
+    {"title": "Video · ukážka", "id": "video", "image": "/assets/images/hero-foreground-source.webp"},
+    {"title": "Fotenie · ukážka", "id": "blue", "image": "/assets/images/hero-foreground-blue.webp"},
+    {"title": "Fotenie · detail", "id": "dark", "image": "/assets/images/hero-foreground-dark-blue.webp"}
   ]
 }
