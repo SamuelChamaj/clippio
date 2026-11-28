@@ -6,8 +6,8 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <title>Videá | Clippio</title>
-  <link rel="icon" href="/assets/images/clippio-logo.png">
-  <link rel="apple-touch-icon" href="/assets/images/clippio-logo.png">
+  <link rel="icon" href="/assets/images/clippio-logo.webp">
+  <link rel="apple-touch-icon" href="/assets/images/clippio-logo.webp">
   <meta name="description" content="Videá z Instagramu, TikToku a YouTube – Clippio."/>
   <meta name="robots" content="index, follow"/>
   <link rel="canonical" href="https://clippio.sk/videa"/>
@@ -27,15 +27,17 @@
     .videa-modal__close { position: absolute; top: .5rem; right: .5rem; background: #0008; color: #fff; border: none; border-radius: 50%; width: 32px; height: 32px; cursor: pointer; }
     .videa-card img { width: 100%; height: 100%; object-fit: cover; }
     .videa-card__meta { position: absolute; bottom: 0; left: 0; right: 0; padding: .6rem; background: linear-gradient(transparent, rgba(0,0,0,.85)); color: #fff; font-size: .85rem; }
-  </style>
+  
+    .skeleton-card { aspect-ratio: 9/16; border-radius: .9rem; background: #111; position: relative; overflow: hidden; }
+    .skeleton-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,.08) 50%, transparent 100%); animation: shimmer 1.4s infinite; }
+    @keyframes shimmer { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+</style>
 </head>
 <body class="antialiased">
   <nav class="site-nav" aria-label="Hlavné menu">
     <a class="site-nav__brand" href="/">Clippio<span class="brand-dot">.</span></a>
     <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-nav-panel"><span class="site-nav__toggle-label">Menu</span><span class="site-nav__bars" aria-hidden="true"></span></button>
-    <div class="site-nav__panel" id="site-nav-panel" hidden>
-      <a href="/fotenie/">Fotenie</a><a href="/natacanie-videi/">Natáčanie videí</a><a href="/praca-s-dronom/">Práca s dronom</a><a href="/baliky/">Balíky</a><a href="/co-robime/">Čo robíme</a><a href="/portfolio/">Portfólio</a><a href="/videa/">Videá</a><a href="/technika/">Technika</a><a href="/kontakt/">Kontakt</a>
-    </div>
+    <div class="site-nav__panel" id="site-nav-panel" hidden><a href="/sluzby/">Služby</a><a href="/baliky/">Balíky</a><a href="/co-robime/">Čo robíme</a><a href="/portfolio/">Portfólio</a><a href="/videa/">Videá</a><a href="/technika/">Technika</a><a href="/kontakt/">Kontakt</a></div>
   </nav>
   <main class="portfolio-page" id="main-content">
     <header class="portfolio-page__header">
@@ -48,7 +50,10 @@
       <button data-filter="youtube">YouTube</button>
       
     </div>
-    <div id="videa-grid" class="videa-grid">Načítavam…</div>
+    <div id="videa-grid" class="videa-grid">
+      <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+      <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+    </div>
   </main>
   <div id="videa-modal" class="videa-modal">
     <div class="videa-modal__box">

@@ -68,3 +68,7 @@ Keď sa niekto pýta na konkrétny typ videoprodukcie, live, nehnuteľnosti, eve
 ## Technika
 - [Technika](https://clippio.sk/technika/): Prehľad vlastnej techniky (DJI Osmo Mobile 6, Mic Mini 2, dron Mini 3, iPhone). Sony fotoaparáty si podľa potreby požičiava.
 
+
+## Služby
+- [Služby](https://clippio.sk/sluzby/): Prehľad hlavných služieb (natáčanie videí, fotenie, práca s dronom). Odtiaľ sa dá prejsť na detailné stránky.
+
